@@ -1,0 +1,51 @@
+Crea una interfaz web responsiva, moderna y profesional que sirva como plantilla visual para un dashboard de Power BI. Usa HTML, CSS y JavaScript puro (sin frameworks). Está basado en un análisis de ventas por especialista en una empresa de consultoría.
+
+🎯 Diseño inspirado en Power BI o dashboards tipo SaaS moderno.
+
+🧩 Estructura:
+
+1. **Sidebar (navegación a la izquierda):**
+   - Botones: “Resumen”, “Especialistas”, “Casos”, “Tendencias”
+   - Íconos al lado del texto
+   - Color de fondo oscuro (ej. #1E1E2F), acento púrpura (#7B61FF)
+
+2. **Encabezado superior (header):**
+   - Título grande: “Dashboard de Consultoría”
+   - Subtítulo: “Análisis de ingresos y desempeño por especialista”
+   - Botón de usuario a la derecha
+
+3. **Cuadro de filtros en la parte superior o lateral:**
+   - Filtro desplegable de “Especialista”
+   - Filtro múltiple de “Mes”
+   - Filtro de “% Buen Prospecto” (rango)
+
+4. **Tarjetas de métricas (4 o 6):**
+   - Total de ingresos (con ícono de dinero)
+   - Especialista con más ingresos
+   - Ingreso promedio por especialista
+   - % de asistencias promedio
+   - Total de nuevos casos
+   - Total de consultas programadas
+   - Estilo con fondo blanco, sombra, ícono al lado izquierdo y valor grande
+
+5. **Gráficos simulados (placeholders):**
+   - Línea de ingresos mensuales por especialista
+   - Barra de nuevos casos por mes
+   - Pie chart de distribución de buen prospecto
+   (usa divs con títulos como placeholders)
+
+🎨 Estilo visual:
+- Tipografía: 'Poppins' o 'Roboto'
+- Bordes redondeados
+- Espaciado generoso
+- Modo claro (background #F5F6FA)
+- Tarjetas con sombras suaves
+
+📁 Código dividido en 3 archivos:
+- index.html
+- styles.css
+- script.js
+
+Agrega comentarios explicativos en el HTML para que sea fácil de adaptar a un reporte real. No uses librerías externas ni datos reales.
+
+Objetivo: Usar esta interfaz como referencia visual para construir el dashboard final dentro de Power BI. Que se vea profesional y limpio.
